@@ -1,3 +1,5 @@
+
+
 # 2D Time Crystal
 
 Simulation of **Discrete Time Crystals (DTC)** on both 1D and 2D qubit lattices using [Google Cirq](https://quantumai.dev/cirq).
@@ -20,7 +22,7 @@ A discrete time crystal is a driven (Floquet) many-body system that exhibits sub
 1. **Install dependencies:**
 
    ```bash
-   pip install cirq cirq-google qsimcirq numpy sympy matplotlib scipy ipython
+   pip install cirq cirq-google qsimcirq numpy sympy matplotlib scipy ipython jupyter
    ```
 
 2. **Run the notebook:**
